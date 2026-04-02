@@ -1,0 +1,319 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Fixed Logo */
+.logo {
+  position: fixed;
+  top: 20px;
+  left: 40px;
+  font-size: 28px;
+  font-weight: bold;
+  z-index: 1000;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  padding: 20px;
+  z-index: 1000;
+}
+
+.navbar-toggler {
+  filter: invert(1);
+}
+
+/* Fullscreen Menu */
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #000;
+  z-index: 999;
+}
+
+.menu-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.menu a {
+  color: white;
+  font-size: 28px;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: orange;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background-color: #030000;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.hero p {
+  color: #aaa;
+}
+
+/* Buttons */
+.btn-warning {
+  background: #ffa500;
+  border: none;
+}
+
+.btn-warning:hover {
+  background: #e69500;
+}
+
+/* Scroll */
+.scroll-down {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+}
+
+.scroll-down .circle {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #ffa500;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* STUDIO */
+.studio-section {
+  background: #f8f8f8;
+  padding: 100px 0;
+}
+
+.content {
+  padding: 60px;
+}
+
+.content h1 {
+  font-size: 60px;
+}
+
+.content span {
+  font-weight: 300;
+}
+
+.content p {
+  color: #777;
+}
+
+/* Profile */
+.profile img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+/* Image */
+.image img {
+  height: 90vh;
+  object-fit: cover;
+}
+
+/* Vertical Text */
+.vertical-text {
+  position: fixed;
+  left: 10px;
+  bottom: 100px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+/* UNIQUE SECTION */
+.unique-section {
+  min-height: 100vh;
+  background: #000;
+}
+
+/* Slight text tone */
+.unique-section p {
+  color: #aaa;
+}
+
+/* Button fix (reuse your theme) */
+.btn-warning {
+  background: #ffa500;
+  border: none;
+}
+
+.btn-warning:hover {
+  background: #e69500;
+}
+
+/* Service boxes hover */
+.service-box {
+  transition: 0.3s;
+  border-color: #222 ;
+}
+
+.service-box:hover {
+  background: #111;
+}
+
+/* TEAM SECTION */
+.team-section {
+  background: #f8f8f8;
+}
+
+/* Card */
+.team-card img {
+  display: block;
+  transition: 0.3s;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.team-card:hover .overlay {
+  opacity: 1;
+}
+
+.team-card:hover img {
+  transform: scale(1.05);
+}
+/* TESTIMONIAL SECTION */
+.testimonial-section {
+  background: #f1f1f1;   /* lighter grey (clean like your image) */
+  padding: 120px 0;     /* more top-bottom spacing */
+}
+
+/* Extra spacing for heading */
+.testimonial-section h1 {
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+/* Avatar spacing */
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 0.5;
+  transition: 0.3s;
+  margin: 0 5px; /* spacing between avatars */
+}
+
+/* Active Avatar */
+.active-avatar {
+  border: 3px solid orange;
+  opacity: 1;
+  transform: scale(1.15);
+}
+
+/* Carousel content spacing */
+.testimonial-content {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* Paragraph spacing */
+.testimonial-content p {
+  line-height: 1.8;
+}
+
+/* Arrow spacing */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+/* PUBLICATIONS SECTION */
+.publications-section {
+  background: #f5f5f5; /* clean light background */
+}
+
+/* Image hover container */
+.img-hover img {
+  transition: 0.4s ease;
+}
+
+/* Zoom effect */
+.img-hover:hover img {
+  transform: scale(1.08);
+}
+
+/* Optional overlay effect */
+.img-hover {
+  position: relative;
+}
+
+.img-hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.img-hover:hover::after {
+  opacity: 1;
+}
+
+/* FOOTER */
+.footer-section {
+  background: #000;
+  padding-bottom: 40px;
+}
+
+/* Input */
+.footer-input {
+  background: #111;
+  border-radius: 50px;
+  padding: 5px 10px;
+}
+
+.footer-input input {
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+.footer-input input::placeholder {
+  color: #777;
+  font-size: 12px;
+}
+
+/* Links */
+.footer-links li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: #aaa;
+}
+
+.footer-links li.active {
+  color: orange;
+}
+
+.footer-links li:hover {
+  color: white;
+}
